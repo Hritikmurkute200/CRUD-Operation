@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div>
+        <form action=""method="POST">
+            {% csrf_token %}
+            <label for="">Please enter your First name
+                <input type="text" placeholder="Enter your name"
+                name="ufirst_name"
+                value="">
+            </label>
+            <br>
+            <label for="">Please enter your Last name
+                <input type="text" placeholder="Enter your name"
+                name="ulast_name">
+            </label>
+            <br>
+            <label for="">Please enter your Phone no
+                <input type="number" placeholder="Enter your name"
+                name="uphone">
+            </label>
+            <label for="">Please enter your age
+                <input type="number" placeholder="Enter your name"
+                name="uage">
+            </label>
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <br>
+    <a href="{% url 'read' %}">Go to read page</a>
+</body>
+</html>

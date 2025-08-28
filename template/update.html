@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        {% csrf_token %}
+        <label for="">Enter first name
+            <input type="text" value="{{emp.Ename}}" name="fname" placeholder="Enter name ">
+        </label>
+        <br>
+        <label for="">Enter last name
+            <input type="text" value="{{emp.Elastname}}" name="lname" placeholder="Enter name ">
+        </label>
+        <br>
+        <label for="">Enter Phone number
+            <input type="number" value="{{emp.Ephoneno}}" name="phone" placeholder="Enter phone ">
+        </label>
+        <br>
+        <label for="">Enter age 
+            <input  type="number" name="age" value="{{emp.Eage}}" placeholder="Enter age ">
+        </label>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
